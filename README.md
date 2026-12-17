@@ -2,6 +2,9 @@
 
 Convert a Telegram Desktop chat export (`result.json`) into a clean, printable HTML file, then save it as PDF from your browser. Offline, no upload, one Python file, no dependencies.
 
+> **No Python, or need a court-ready PDF?** The free web app **[ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/)** does it in your browser, nothing uploaded: WhatsApp, Telegram, Discord, iMessage, Messenger, Slack, and also **[ChatGPT](https://martincrescenzo-dotcom.github.io/chatexhibit/chatgpt-conversation-to-pdf/)** and **[Claude](https://martincrescenzo-dotcom.github.io/chatexhibit/claude-conversation-to-pdf/)** conversation exports. Readable chat PDF free; numbered evidence transcript with the SHA-256 of the export, EUR 9 one-time.
+
+
 Handles single-chat exports and full-account exports, formatted text, photos/files/stickers (shown as placeholders) and service messages.
 
 ## Usage
