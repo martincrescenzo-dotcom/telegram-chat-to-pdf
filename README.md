@@ -22,9 +22,9 @@ python3 telegram_to_html.py result.json > chat.html
 
 For court, HR, insurance, landlord or police files, the free script is not enough: you usually need numbered messages, a cover sheet, page numbers and a hash so the document can be shown to be unaltered.
 
-**[ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/)** does that in the browser (nothing is uploaded): numbered transcript, cover sheet, page "x of y", SHA-256 of the original export. Also supports WhatsApp, Signal, Messenger, Instagram, Discord, Slack, Google Chat, LINE and KakaoTalk. Preview free, €9 one-time for the full PDF.
+**[ChatExhibit](https://martincrescenzo-dotcom.github.io/chatexhibit/)** does that in the browser (nothing is uploaded): numbered transcript, cover sheet, page "x of y", SHA-256 of the original export. Also supports WhatsApp, Messenger, Instagram, Discord, Slack, Google Chat, LINE and KakaoTalk. Preview free, €9 one-time for the full PDF.
 
-See also: [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf).
+See also: [sms-backup-to-pdf](https://github.com/martincrescenzo-dotcom/sms-backup-to-pdf) (Android texts), [whatsapp-chat-to-pdf](https://github.com/martincrescenzo-dotcom/whatsapp-chat-to-pdf), [discord-chat-to-pdf](https://github.com/martincrescenzo-dotcom/discord-chat-to-pdf).
 
 ## License
 
